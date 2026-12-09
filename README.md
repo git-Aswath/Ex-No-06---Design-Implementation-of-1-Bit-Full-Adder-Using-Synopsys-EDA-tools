@@ -53,16 +53,16 @@ The aim is to design and implement a 1-bit Full Adder using Synopsys EDA tool an
 ## Schematic Diagram
 ### 1. Schematic of 1-Bit Full Adder:
 
-<img width="712" height="337" alt="Screenshot 2026-11-10 155301" src="https://github.com/user-attachments/assets/3e905133-3777-445a-9e2c-e1cb69b58c72" />
+<img width="1326" height="617" alt="EXP6 - Schematic Circuit" src="https://github.com/user-attachments/assets/ef4b0f7b-bbf7-4565-9efe-6eeb9aeb1047" />
 
+### 2. Transient Response Setup:
 
+<img width="1534" height="818" alt="EXP6 - Transient Reponse Setup" src="https://github.com/user-attachments/assets/e3a7dc76-7702-41e2-8e4d-2bad71097eb0" />
 
 ## Output
 ### Transient Analysis Output:
-<img width="931" height="467" alt="Screenshot 2026-11-10 155335" src="https://github.com/user-attachments/assets/e2d05621-8d77-4425-9354-bac9075b2d43" />
 
-<img width="959" height="452" alt="Screenshot 2026-11-10 155421" src="https://github.com/user-attachments/assets/d8535c76-6abc-496f-88bb-cc7f1c9fce7b" />
-
+<img width="1534" height="646" alt="EXP6 - Output Waveform" src="https://github.com/user-attachments/assets/4f1eca7a-f1c1-438b-8044-3be293ef7108" />
 
 ## Results
 1. Successfully designed the **1-bit Full Adder** schematic using **Synopsys EDA tools**.
